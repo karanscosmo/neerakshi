@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight, Droplets, Sprout, Wheat } from "lucide-react";
 import { getAtlasData, getPreparedMetadata, getCropRows } from "@/lib/data/atlas";
 import { CropExplorer } from "@/components/crops/CropExplorer";
+import { CROP_IMAGES, DEFAULT_CROP_IMAGE } from "@/lib/cropImages";
 import { DataNotice, PageHeader, SectionHeading, SourceLine } from "@/components/shared/ui";
 import { formatDate, formatNumber } from "@/lib/utils";
 
@@ -80,10 +80,10 @@ export default async function CropsPage() {
         irrigatedSharePct: point.irrigatedSharePct ?? 0,
       }));
 
-    return {
+      return {
       key: cropKey,
       name: cropKey,
-      image: "/images/crops/default.png",
+      image: CROP_IMAGES[cropKey] ?? DEFAULT_CROP_IMAGE,
       series,
       states: stateRows.map((state) => ({
         state: state.state,
