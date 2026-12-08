@@ -1,0 +1,57 @@
+{
+  "total_taluks": 32,
+  "total_area_ha": 741.07,
+  "total_production_tonnes": 1371.35,
+  "top_10_taluks": [
+    {
+      "taluk": "State Total",
+      "area_ha": 167.26,
+      "production_tonnes": 292.61
+    },
+    {
+      "taluk": "Belagavi",
+      "area_ha": 50.81,
+      "production_tonnes": 116.4
+    },
+    {
+      "taluk": "Vijayapura",
+      "area_ha": 43.11,
+      "production_tonnes": 50.92
+    },
+    {
+      "taluk": "Kalaburagi",
+      "area_ha": 40.74,
+      "production_tonnes": 22.69
+    },
+    {
+      "taluk": "Koppal",
+      "area_ha": 36.16,
+      "production_tonnes": 64.79
+    },
+    {
+      "taluk": "Haveri",
+      "area_ha": 35.56,
+      "production_tonnes": 79.5
+    },
+    {
+      "taluk": "Raichur",
+      "area_ha": 29.84,
+      "production_tonnes": 62.7
+    },
+    {
+      "taluk": "Gadag",
+      "area_ha": 29.64,
+      "production_tonnes": 37.13
+    },
+    {
+      "taluk": "Vijayanagara",
+      "area_ha": 27.85,
+      "production_tonnes": 66.44
+    },
+    {
+      "taluk": "Dharwad",
+      "area_ha": 24.98,
+      "production_tonnes": 32.46
+    }
+  ]
+}

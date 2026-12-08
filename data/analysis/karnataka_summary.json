@@ -1,0 +1,36 @@
+{
+  "dataset": "crop_production_karnataka",
+  "total_records": 1346,
+  "districts": 32,
+  "crops": 18,
+  "seasons": 4,
+  "total_area_ha": 741.07,
+  "total_production_tonnes": 1371.35,
+  "major_crops_by_area": [
+    {
+      "crop": "Total Food Grains",
+      "area_ha": 167.26,
+      "production_tonnes": 292.6
+    },
+    {
+      "crop": "All Crops",
+      "area_ha": 167.26,
+      "production_tonnes": 292.61
+    },
+    {
+      "crop": "Cereals",
+      "area_ha": 99.1,
+      "production_tonnes": 254.9
+    },
+    {
+      "crop": "Nutri/Coarse Cereals",
+      "area_ha": 72.29,
+      "production_tonnes": 171.83
+    },
+    {
+      "crop": "Maize",
+      "area_ha": 38.35,
+      "production_tonnes": 123.75
+    }
+  ]
+}

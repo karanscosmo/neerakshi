@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-07T06:10:25.259517+00:00",
+  "generatedAt": "2026-12-08T06:25:27.776157+00:00",
   "indexVersion": "0.1.0",
   "districtCount": 735,
   "rainfallDistricts": 735,
@@ -22,7 +22,7 @@
   "files": {
     "VALIDATION_REPORT.md": {
       "bytes": 6258,
-      "sha256": "ab5a806c97fbfa43"
+      "sha256": "a6e69aeac074150e"
     },
     "advisories.csv": {
       "bytes": 193,
@@ -30,7 +30,7 @@
     },
     "atlas.json": {
       "bytes": 871634,
-      "sha256": "be30c5566be3ccdd"
+      "sha256": "7b0b40b32d60beef"
     },
     "climate_summary.json": {
       "bytes": 452226,
@@ -57,8 +57,8 @@
       "sha256": "85dc1dc33e408796"
     },
     "metadata.json": {
-      "bytes": 1635,
-      "sha256": "2ce99792039c95d6"
+      "bytes": 1721,
+      "sha256": "4d778e4cc4211bd2"
     },
     "rainfall_district_monthly.csv": {
       "bytes": 11664180,

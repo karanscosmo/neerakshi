@@ -151,6 +151,7 @@ export interface CropRow {
 }
 
 const DATA_DIR = path.join(process.cwd(), "data", "prepared");
+const PROCESSED_DIR = path.join(process.cwd(), "data", "processed");
 
 let atlasCache: AtlasData | null = null;
 
@@ -233,7 +234,7 @@ let karnatakaGwCache: KarnatakaGwRow[] | null = null;
 
 export async function getKarnatakaGroundwaterRows(): Promise<KarnatakaGwRow[]> {
   if (!karnatakaGwCache) {
-    const raw = await fs.readFile(path.join(DATA_DIR, "groundwater_karnataka.csv"), "utf8");
+    const raw = await fs.readFile(path.join(PROCESSED_DIR, "groundwater_karnataka.csv"), "utf8");
     const parsed = Papa.parse<KarnatakaGwRow>(raw, {
       header: true,
       dynamicTyping: true,
@@ -258,7 +259,7 @@ let karnatakaIrrCache: KarnatakaIrrRow[] | null = null;
 
 export async function getKarnatakaIrrigationRows(): Promise<KarnatakaIrrRow[]> {
   if (!karnatakaIrrCache) {
-    const raw = await fs.readFile(path.join(DATA_DIR, "irrigation_district.csv"), "utf8");
+    const raw = await fs.readFile(path.join(PROCESSED_DIR, "irrigation_karnataka.csv"), "utf8");
     const parsed = Papa.parse<KarnatakaIrrRow>(raw, {
       header: true,
       dynamicTyping: true,

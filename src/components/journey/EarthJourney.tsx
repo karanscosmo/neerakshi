@@ -244,24 +244,20 @@ export function EarthJourney({ data }: { data: JourneyData }) {
         className="absolute inset-x-0 top-0 z-30 mx-auto flex max-w-[1500px] items-center justify-between px-4 py-5 sm:px-6"
       >
         <Logo />
-        <div className="flex items-center gap-1 sm:gap-3">
-          <Link
-            href="/atlas"
-            className="hidden rounded-full px-3 py-2 text-xs text-cloud/80 transition-colors hover:text-cloud sm:inline-flex"
-          >
-            Atlas
-          </Link>
-          <Link
-            href="/advisor"
-            className="hidden rounded-full px-3 py-2 text-xs text-cloud/80 transition-colors hover:text-cloud sm:inline-flex"
-          >
-            Field advisor
-          </Link>
-          <Link href="/overview" className="btn-ghost min-h-10 px-4 py-2 text-xs">
-            Enter platform
-            <ArrowUpRight className="h-3.5 w-3.5" aria-hidden />
-          </Link>
-        </div>
+<div className="flex items-center gap-1 sm:gap-3">
+            <Link
+              href="/atlas"
+              className="hidden rounded-full px-3 py-2 text-xs text-cloud/80 transition-colors hover:text-cloud sm:inline-flex"
+            >
+              Atlas
+            </Link>
+            <Link
+              href="/advisor"
+              className="hidden rounded-full px-3 py-2 text-xs text-cloud/80 transition-colors hover:text-cloud sm:inline-flex"
+            >
+              Field advisor
+            </Link>
+          </div>
       </nav>
 
       <section className="hero noise relative min-h-[100svh] overflow-hidden">
